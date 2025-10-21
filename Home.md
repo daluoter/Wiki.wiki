@@ -1,0 +1,2 @@
+Welcome to the Wiki wiki!
+THIS IS ALL KNOWLEDGE ABOUT THIS PROJECT!!
